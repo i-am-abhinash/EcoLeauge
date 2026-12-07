@@ -1,6 +1,15 @@
+# EcoLeauge
+
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="EcoLeauge — Gamified environmental education" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#key-features">Key Features</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a>
+</p>
+
 <div align="center">
 
-# EcoLeauge
 
 ### Gamified Environmental Education Platform
 
