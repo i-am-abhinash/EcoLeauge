@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌱 EcoLeauge
+# EcoLeauge
 
 ### Gamified Environmental Education Platform
 
@@ -22,7 +22,22 @@ Making environmental learning more interactive, engaging, and meaningful through
 
 ---
 
-## 🌍 Overview
+## Contents
+
+- [Overview](#overview)
+- [Problem](#problem)
+- [Solution](#solution)
+- [Key Features](#key-features)
+- [How It Works](#how-it-works)
+- [Project Structure](#project-structure)
+- [Technology](#technology)
+- [Getting Started](#getting-started)
+- [Project Goals](#project-goals)
+- [Future Improvements](#future-improvements)
+- [Development Status](#development-status)
+- [Author](#author)
+
+## Overview
 
 **EcoLeauge** is a gamified environmental education platform designed to promote awareness about sustainability and environmental protection.
 
@@ -32,7 +47,7 @@ Instead of relying only on traditional learning methods, EcoLeauge explores how 
 
 ---
 
-## 🎯 Problem
+## Problem
 
 Environmental education is important, but traditional learning approaches can struggle to keep students engaged.
 
@@ -48,7 +63,7 @@ EcoLeauge approaches this problem through:
 
 ---
 
-## 💡 Solution
+## Solution
 
 EcoLeauge transforms environmental education into an interactive experience.
 
@@ -75,13 +90,13 @@ Greater Environmental Awareness
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 📚 Interactive Learning
+### Interactive Learning
 
 Provides educational content around environmental and sustainability-related topics.
 
-### 🎮 Gamification
+### Gamification
 
 Introduces game-inspired elements such as:
 
@@ -91,21 +106,21 @@ Introduces game-inspired elements such as:
 - Progression
 - Interactive activities
 
-### 🌍 Sustainability Focus
+### Sustainability Focus
 
 The platform is centered around real-world environmental issues and encourages users to learn about sustainable practices.
 
-### 👥 Student-Oriented Experience
+### Student-Oriented Experience
 
 The platform is designed with students and educational institutions in mind, with an emphasis on making learning more engaging.
 
-### 🏆 Progress-Based Learning
+### Progress-Based Learning
 
 Users can participate in activities and receive rewards based on their performance and engagement.
 
 ---
 
-## 🔄 How It Works
+## How It Works
 
 ```text
 +----------------------+
@@ -143,7 +158,7 @@ Users can participate in activities and receive rewards based on their performan
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 The repository is organized into separate client and server components.
 
@@ -165,7 +180,7 @@ This separation provides a foundation for developing the user interface and back
 
 ---
 
-## 🛠️ Technology
+## Technology
 
 The repository is primarily identified as a **JavaScript project**.
 
@@ -181,7 +196,7 @@ The repository is primarily identified as a **JavaScript project**.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -217,7 +232,7 @@ Run the appropriate development command defined in the client and server package
 
 ---
 
-## 📊 Project Goals
+## Project Goals
 
 EcoLeauge aims to explore how technology and gamification can contribute to environmental education.
 
@@ -231,7 +246,7 @@ The project focuses on three main goals:
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 Potential future improvements include:
 
@@ -248,11 +263,11 @@ Potential future improvements include:
 
 ---
 
-## 🧪 Development Status
+## Development Status
 
 <div align="center">
 
-### 🚧 Active Development
+### Active Development
 
 </div>
 
@@ -262,7 +277,7 @@ The current repository contains separate client and server components, providing
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 <div align="center">
 
@@ -286,7 +301,7 @@ The current repository contains separate client and server components, providing
 
 <div align="center">
 
-### 🌱 Learn. Play. Understand. Make an Impact.
+### Learn. Play. Understand. Make an Impact.
 
 ⭐ Explore the repository and follow the development of EcoLeauge.
 
